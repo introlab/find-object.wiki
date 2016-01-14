@@ -1,3 +1,9 @@
+ * [Introduction](#introduction)  
+ * [Details](#details)  
+ * [TCP information](#tcp-information)  
+
+***
+
 # Introduction
 
 This tutorial will show how to add an object using your webcam. Note that version 0.4 is used here.
@@ -66,7 +72,7 @@ This tutorial will show how to add an object using your webcam. Note that versio
 
    ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial1/15.png)
 
-# TCP information 
+## TCP information 
 **Find-Object 0.4.3 required**
 
 Some information about objects detected like ID and position are sent over TCP on a port. 
