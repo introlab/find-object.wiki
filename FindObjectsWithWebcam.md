@@ -76,7 +76,39 @@ This tutorial will show how to add an object using your webcam. Note that versio
 **Find-Object 0.4.3 required**
 
 Some information about objects detected like ID and position are sent over TCP on a port. 
- * Publish detected objects (with **position**, **rotation**, **scale** and **shear**), formatted as `[Msg size in bytes (uint32), ObjectId1 (int32), objectWidth (int32), objectHeight (int32), h## (float64) x 9 , filename (QString), inliers (int32), outliers (int32), ObjectId2 ...]` where h## is a 3x3 homography matrix (h31 = dx and h32 = dy, see [QTransform](http://developer.qt.nokia.com/doc/qt-4.8/qtransform.html)). Example handling the message ([TcpClient.cpp](https://github.com/introlab/find-object/blob/master/tools/tcpClient/TcpClient.cpp), [TcpClient.h](https://github.com/introlab/find-object/blob/master/tools/tcpClient/TcpClient.h) and [main.cpp](https://github.com/introlab/find-object/blob/master/tools/tcpClient/main.cpp)). The [Qt Data Types serialization page](http://doc.qt.io/qt-4.8/datastreamformat.html) can be also useful to understand the [DetectionInfo](https://github.com/introlab/find-object/blob/master/include/find_object/DetectionInfo.h) object serialization (see `operator<<(...)` function). 
+ * Publish detected objects format: 
+  ```
+[uint16: Message size in bytes] 
+[uint32: Number of detected objects] 
+
+First object detected:
+[int32: Object's ID] 
+
+QSize (Object size):
+[int32: Width in pixels]
+[int32: Height in pixels]
+
+QTransform (Homography transform):
+[float64: H11]
+[float64: H12]
+[float64: H13]
+[float64: H21]
+[float64: H22]
+[float64: H23]
+[float64: H31]
+[float64: H32]
+[float64: H33]
+
+QString (File name):
+[uint32: string length, 0xFFFFFFFF if null]
+[string data in UTF-16 format, nothing if string is null]
+
+[int32: inliers count]
+[int32: outliers count]
+
+Then objects 2, 3, 4...
+```
+ * Example handling the message ([TcpClient.cpp](https://github.com/introlab/find-object/blob/master/tools/tcpClient/TcpClient.cpp), [TcpClient.h](https://github.com/introlab/find-object/blob/master/tools/tcpClient/TcpClient.h) and [main.cpp](https://github.com/introlab/find-object/blob/master/tools/tcpClient/main.cpp)). The [Qt Data Types serialization page](http://doc.qt.io/qt-4.8/datastreamformat.html) can be also useful to understand the [DetectionInfo](https://github.com/introlab/find-object/blob/master/include/find_object/DetectionInfo.h) object serialization. 
  * Note that parameter `Homography/homographyComputed` must be true (default true) in order to publish the topic.
  * Parameter `General/mirrorView` would be false in order to visualize correctly the homography values returned.
  * You can set manually a port, see parameter `General/port`.
