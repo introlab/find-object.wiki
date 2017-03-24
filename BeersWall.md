@@ -5,20 +5,20 @@
 This tutorial will show how to detect many objects using `General/invertSearch` mode. 
 
 # Downloads
-  1. File->Load settings…, select the downloaded [beers_wall.ini](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall.ini).
-  2. Edit->Add objects from files…, select all objects in the downloaded [objs.zip](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/objs.zip).
-  3. Right-click on the scene, select "Graphics View", uncheck "Show features" and set alpha to 200.
-  4. Edit->Camera from single file…, select one of these two scenes (without and with flash):
-   * ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall_scene.jpg)
-   * ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall_sceneWithFlash.jpg)
+1. File->Load settings…, select the downloaded [beers_wall.ini](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall.ini).
+2. Edit->Add objects from files…, select all objects in the downloaded [objs.zip](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/objs.zip).
+3. Right-click on the scene, select "Graphics View", uncheck "Show features" and set alpha to 200.
+4. Edit->Camera from single file…, select one of these two scenes (without and with flash):
+    * ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall_scene.jpg)
+    * ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/beers_wall_sceneWithFlash.jpg)
 
 # Results
-   * You will have results like this (results shown with incremental vocabulary from version **0.4.4**):
+* You will have results like this (results shown with incremental vocabulary from version **0.4.4**):
 
     ![](https://raw.githubusercontent.com/wiki/introlab/find-object/doc/tutorial5/results.jpg)
 
-   * You can move your mouse over the rectangles on the scene (the scene should be in *Graphics View* mode) to automatically scroll the corresponding object on the objects panel.
-   * When using [find_object-tcpClient](FindObjectsWithWebcam#TCP_information), the output of detected objects would look like this:
+* You can move your mouse over the rectangles on the scene (the scene should be in *Graphics View* mode) to automatically scroll the corresponding object on the objects panel.
+* When using [find_object-tcpClient](FindObjectsWithWebcam#TCP_information), the output of detected objects would look like this:
     
     ```bash
 $ ./find_object-tcpClient 50827
@@ -63,6 +63,7 @@ Connecting to "172.16.4.141:50827"... connected!
 (21:01:55.972) Object 24 detected, Qt corners at (2754.097900,1039.816162) (3075.928241,1021.690901) (2758.455047,1320.022696) (3095.539707,1311.675073)
 (21:01:55.972) Object 24 detected, Qt corners at (1297.215332,1310.303223) (1725.513204,1305.739313) (1293.358898,1683.696777) (1743.218773,1699.459953)
     ```
+
  ## Raw results 
 | Object 1 | Object 2 | Object 3 |
 |---|---|---|
