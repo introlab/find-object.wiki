@@ -20,13 +20,13 @@ This tutorial will show how to detect many objects using `General/invertSearch` 
 * You can move your mouse over the rectangles on the scene (the scene should be in *Graphics View* mode) to automatically scroll the corresponding object on the objects panel.
 * When using [find_object-tcpClient](FindObjectsWithWebcam#TCP_information), the output of detected objects would look like this:
     
-    ```bash
+```bash
 $ ./find_object-tcpClient 50827
 Connecting to "172.16.4.141:50827"...
 Connecting to "172.16.4.141:50827"... connected!
 ---
 (21:01:55.971) Object 1 detected, Qt corners at (1317.398804,177.430923) (1738.706629,163.030361) (1305.622033,500.797161) (1755.891394,498.859227)
-(21:01:55.971) Object 3 detected, Qt corners at (55.294193,554.204956) (426.064552,547.537330) (32.838785,885.343984) (426.155227,905.544952)
+(21:01:55.971) O`bject 3 detected, Qt corners at (55.294193,554.204956) (426.064552,547.537330) (32.838785,885.343984) (426.155227,905.544952)
 (21:01:55.971) Object 3 detected, Qt corners at (71.478615,178.562042) (456.857208,172.993064) (50.241685,506.002224) (442.932492,531.723829)
 (21:01:55.971) Object 3 detected, Qt corners at (879.419067,936.265564) (1295.234319,930.953651) (869.996144,1282.797771) (1304.148759,1300.360317)
 (21:01:55.971) Object 4 detected, Qt corners at (2297.575928,137.171967) (2512.953193,128.457046) (2300.870650,503.949785) (2536.227143,526.224475)
@@ -62,7 +62,7 @@ Connecting to "172.16.4.141:50827"... connected!
 (21:01:55.972) Object 24 detected, Qt corners at (430.876221,925.826477) (819.089754,915.938698) (423.822790,1281.834255) (837.712569,1297.366430)
 (21:01:55.972) Object 24 detected, Qt corners at (2754.097900,1039.816162) (3075.928241,1021.690901) (2758.455047,1320.022696) (3095.539707,1311.675073)
 (21:01:55.972) Object 24 detected, Qt corners at (1297.215332,1310.303223) (1725.513204,1305.739313) (1293.358898,1683.696777) (1743.218773,1699.459953)
-    ```
+```
 
  ## Raw results 
 | Object 1 | Object 2 | Object 3 |
