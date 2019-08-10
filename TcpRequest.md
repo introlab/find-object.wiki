@@ -12,7 +12,7 @@ In this example, a Find-Object instance is running and wait on TCP for images co
  * Files: [box.png](https://github.com/introlab/find-object/blob/master/bin/box.png), [box_in_scene.png](https://github.com/introlab/find-object/blob/master/bin/box_in_scene.png)
  * Start Find-Object in console mode with image server activated:
   ```bash
-$ Find-Object.exe --console --object box.png --config "" --General/invertedSearch false --Camera/6useTcpCamera "true" --Camera/8port 5000 --General/port 6000
+$ Find-Object.exe --console --object box.png --config "" --General/invertedSearch false --Camera/6useTcpCamera "true" --Camera/8port 5000 --General/port 6000 --General/autoStartCamera "true"
 
 [ INFO] Options:
 [ INFO]    GUI mode = false
