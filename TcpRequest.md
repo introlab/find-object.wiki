@@ -114,7 +114,7 @@ JSON written to "out.json"
 ```
 
 ## Streaming images to another computer
-On computer 1 (where Find-Object will run, port 6000 is used to received images, port 7000 is to output detection results):
+On computer 1 (where Find-Object will run, port 6000 is used to received images, port 7000 is used to output detection results):
 ```bash
 # 192.168.0.2
 ./find_object --Camera/6useTcpCamera true \
