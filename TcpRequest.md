@@ -117,7 +117,10 @@ JSON written to "out.json"
 On computer 1 (where Find-Object will run, port 6000 is used to received images, port 7000 is to output detection results):
 ```bash
 # 192.168.0.2
-./find_object --Camera/6useTcpCamera true --Camera/8port 6000 --General/autoStartCamera true --General/port 7000
+./find_object --Camera/6useTcpCamera true \
+   --Camera/8port 6000 \
+   --General/autoStartCamera true \
+   --General/port 7000
 ```
 
 On computer 2 (having a USB camera connected):
